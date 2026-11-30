@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Kept for Mac</title>
-<meta name="description" content="Your place for the documents you can't afford to lose. Kept files household documents on your Mac, reads their dates and puts renewals on your calendar.">
+<title>Fend: Document Vault for Mac</title>
+<meta name="description" content="Your place for the documents you can't afford to lose. Fend files household documents on your Mac, reads their dates and puts renewals on your calendar.">
 <link rel="icon" type="image/svg+xml" href="kept-logo.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&amp;family=Plus+Jakarta+Sans:wght@400..700&amp;family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@500&amp;display=swap">
 <style>
@@ -418,7 +418,7 @@ summary{font-weight:600;letter-spacing:-.015em}
 .paper mark.who{background:#DCE8FF}
 .dropviz .event{margin-top:0}
 .dropviz .event+.event{margin-top:-4px}
-/* Kept, "filing drawer" variation in a minimalist SaaS skin: neutral grey ground, one white sheet,
+/* Fend, "filing drawer" variation in a minimalist SaaS skin: neutral grey ground, one white sheet,
    quiet divider tabs, one blue accent, red only for overdue. The year is still drawn as a ruler. Scoped under .d-win. */
 .d-win{--ground:#F7F7F5;--paper:#FFFFFF;--rule:#EDECE9;--edge:#E4E3DF;--ink:#1F1F1D;--mut:#6B6A66;--blue:#0B63F6;--red:#D4372C;--red-bg:#FDF4F3;--amber:#D9860B;
 --body:"Geist","Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;--t:38px;
@@ -654,7 +654,7 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 .d-win.dark .d-links a.on b{background:#1D2A44;color:#A9C6FF}
 .d-find span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
-/* To review: the scan on the left, what Kept read on the right */
+/* To review: the scan on the left, what Fend read on the right */
 .d-stage{flex:1;min-width:0;background:#F7F7F5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px}
 .d-pass{width:500px;background:#FDFDFB;border:1px solid #DEDDD8;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.10);padding:22px 24px 18px;display:flex;flex-direction:column;gap:14px;transform:rotate(-1deg)}
 .d-pass-top{display:flex;justify-content:space-between;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
@@ -786,7 +786,7 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 <div class="top">
 <div class="wrap">
 <nav>
-  <a class="logo" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#232F36"/><rect x="12" y="17.5" width="15" height="20" rx="3.2" fill="#F1D892"/><rect x="24.5" y="13.5" width="15" height="24" rx="3.2" fill="#E9C46A"/><rect x="37" y="19" width="15" height="18" rx="3.2" fill="#D3A94A"/><rect x="7" y="24.5" width="50" height="28" rx="6" fill="#3A4D57"/><rect x="10" y="27.5" width="44" height="22" rx="3.5" fill="none" stroke="#F2F0EA" stroke-opacity=".55" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3.2 2.8"/><path d="M29.1 43.19Q28.93 43.87 28.95 44.21Q28.97 44.55 29.27 44.67Q29.58 44.78 30.22 44.82L30.15 45.2Q29.65 45.16 28.89 45.15Q28.13 45.14 27.35 45.14Q26.47 45.14 25.72 45.15Q24.97 45.16 24.48 45.2L24.58 44.82Q25.2 44.78 25.56 44.67Q25.91 44.55 26.12 44.21Q26.33 43.87 26.5 43.19L29 33.76Q29.19 33.06 29.16 32.73Q29.12 32.39 28.82 32.27Q28.53 32.15 27.88 32.13L27.98 31.75Q28.43 31.77 29.2 31.79Q29.97 31.81 30.85 31.81Q31.63 31.81 32.37 31.79Q33.12 31.77 33.66 31.75L33.57 32.13Q32.92 32.15 32.56 32.27Q32.2 32.39 32 32.73Q31.8 33.06 31.61 33.76ZM35.81 44.19Q36.23 44.19 36.5 43.88Q36.77 43.56 36.99 42.94L37.31 41.97H37.69L37.19 43.43Q36.83 44.49 36.19 44.98Q35.56 45.47 34.72 45.47Q33.62 45.47 33.12 44.84Q32.63 44.21 32.75 43.13L33.04 40.64Q33.11 39.86 33.06 39.41Q33 38.96 32.83 38.71Q32.66 38.45 32.35 38.27L32.39 38.08Q33.26 38.15 33.89 38.32Q34.51 38.49 34.88 38.84Q35.26 39.19 35.4 39.79Q35.55 40.4 35.47 41.36L35.31 43.41Q35.28 43.75 35.38 43.97Q35.49 44.19 35.81 44.19ZM32.62 38.36Q31.59 38.64 31.21 38.57Q30.84 38.49 30.87 38.19Q30.91 37.9 31.26 37.82Q31.62 37.74 32.62 38.02ZM36.95 32.22Q36.6 32.58 36.36 33.16Q36.12 33.74 35.91 34.42Q35.7 35.1 35.44 35.77Q35.18 36.44 34.79 37Q34.4 37.55 33.82 37.89Q33.24 38.23 32.37 38.21L32.41 38.02Q33.38 37.92 33.95 37.43Q34.52 36.93 34.86 36.19Q35.21 35.45 35.44 34.64Q35.68 33.83 35.94 33.13Q36.21 32.42 36.66 32Q36.98 31.68 37.32 31.58Q37.65 31.48 37.95 31.48Q38.73 31.48 39.14 31.91Q39.54 32.34 39.52 33.01Q39.5 33.36 39.34 33.74Q39.17 34.12 38.84 34.39Q38.51 34.65 38 34.65Q37.5 34.65 37.2 34.34Q36.89 34.03 36.91 33.53Q36.92 33.07 37.23 32.61Q37.54 32.15 38.05 31.89Q38.01 31.87 37.96 31.86Q37.9 31.85 37.82 31.85Q37.51 31.86 37.31 31.96Q37.12 32.05 36.95 32.22Z" fill="#F2F0EA"/></svg>Kept</a>
+  <a class="logo" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#232F36"/><rect x="12" y="17.5" width="15" height="20" rx="3.2" fill="#F1D892"/><rect x="24.5" y="13.5" width="15" height="24" rx="3.2" fill="#E9C46A"/><rect x="37" y="19" width="15" height="18" rx="3.2" fill="#D3A94A"/><rect x="7" y="24.5" width="50" height="28" rx="6" fill="#3A4D57"/><rect x="10" y="27.5" width="44" height="22" rx="3.5" fill="none" stroke="#F2F0EA" stroke-opacity=".55" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3.2 2.8"/><path d="M29.1 43.19Q28.93 43.87 28.95 44.21Q28.97 44.55 29.27 44.67Q29.58 44.78 30.22 44.82L30.15 45.2Q29.65 45.16 28.89 45.15Q28.13 45.14 27.35 45.14Q26.47 45.14 25.72 45.15Q24.97 45.16 24.48 45.2L24.58 44.82Q25.2 44.78 25.56 44.67Q25.91 44.55 26.12 44.21Q26.33 43.87 26.5 43.19L29 33.76Q29.19 33.06 29.16 32.73Q29.12 32.39 28.82 32.27Q28.53 32.15 27.88 32.13L27.98 31.75Q28.43 31.77 29.2 31.79Q29.97 31.81 30.85 31.81Q31.63 31.81 32.37 31.79Q33.12 31.77 33.66 31.75L33.57 32.13Q32.92 32.15 32.56 32.27Q32.2 32.39 32 32.73Q31.8 33.06 31.61 33.76ZM35.81 44.19Q36.23 44.19 36.5 43.88Q36.77 43.56 36.99 42.94L37.31 41.97H37.69L37.19 43.43Q36.83 44.49 36.19 44.98Q35.56 45.47 34.72 45.47Q33.62 45.47 33.12 44.84Q32.63 44.21 32.75 43.13L33.04 40.64Q33.11 39.86 33.06 39.41Q33 38.96 32.83 38.71Q32.66 38.45 32.35 38.27L32.39 38.08Q33.26 38.15 33.89 38.32Q34.51 38.49 34.88 38.84Q35.26 39.19 35.4 39.79Q35.55 40.4 35.47 41.36L35.31 43.41Q35.28 43.75 35.38 43.97Q35.49 44.19 35.81 44.19ZM32.62 38.36Q31.59 38.64 31.21 38.57Q30.84 38.49 30.87 38.19Q30.91 37.9 31.26 37.82Q31.62 37.74 32.62 38.02ZM36.95 32.22Q36.6 32.58 36.36 33.16Q36.12 33.74 35.91 34.42Q35.7 35.1 35.44 35.77Q35.18 36.44 34.79 37Q34.4 37.55 33.82 37.89Q33.24 38.23 32.37 38.21L32.41 38.02Q33.38 37.92 33.95 37.43Q34.52 36.93 34.86 36.19Q35.21 35.45 35.44 34.64Q35.68 33.83 35.94 33.13Q36.21 32.42 36.66 32Q36.98 31.68 37.32 31.58Q37.65 31.48 37.95 31.48Q38.73 31.48 39.14 31.91Q39.54 32.34 39.52 33.01Q39.5 33.36 39.34 33.74Q39.17 34.12 38.84 34.39Q38.51 34.65 38 34.65Q37.5 34.65 37.2 34.34Q36.89 34.03 36.91 33.53Q36.92 33.07 37.23 32.61Q37.54 32.15 38.05 31.89Q38.01 31.87 37.96 31.86Q37.9 31.85 37.82 31.85Q37.51 31.86 37.31 31.96Q37.12 32.05 36.95 32.22Z" fill="#F2F0EA"/></svg>Fend</a>
   <div class="links"><a href="#try">Try it</a><a href="#tabs">Organise</a><a href="#packets">Applications</a><a href="#privacy">Privacy</a><a href="#pricing">Pricing</a></div>
   <button class="theme" id="theme" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button>
   <a class="btn sm" href="#pricing">Download</a>
@@ -802,7 +802,7 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
   <p class="fine">Free for 14 days. Then US$39, once. Nothing leaves your Mac.</p>
   <div class="stage">
   <svg class="stitch" aria-hidden="true"><filter id="stitch-wobble" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter><rect width="100%" height="100%" rx="22" filter="url(#stitch-wobble)"/></svg>
-  <div class="story" role="img" aria-label="How Kept works, shown as a loop. A sample passport, a lease and a car insurance policy are dropped in one at a time. Kept reads the name and date on each, files it under a tab in a stitched pocket, and a renewal reminder appears on the calendar. The passport expires in 90 days, so its reminder is shown as a warning.">
+  <div class="story" role="img" aria-label="How Fend works, shown as a loop. A sample passport, a lease and a car insurance policy are dropped in one at a time. Fend reads the name and date on each, files it under a tab in a stitched pocket, and a renewal reminder appears on the calendar. The passport expires in 90 days, so its reminder is shown as a warning.">
     <div class="st-col" aria-hidden="true">
       <div class="st-papers">
         <div class="st-paper p1 id"><div class="st-beam"></div>
@@ -838,8 +838,8 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
     </div>
     <div class="st-arrow" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M4 14h19M16 7l7 7-7 7"/></svg></div>
     <div class="st-col" aria-hidden="true">
-      <div class="mw"><div class="mw-top"><div class="mw-lights"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><b>Kept</b><div class="mw-seg"><span class="on">Documents</span><span>To review</span><span>Packets</span></div><em>File a document</em></div><div class="mw-tabs"><span class="on" style="--c:#8F8E89"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.8 3.5h4.6l1.3 1.6h6.5V13H1.8z"/></svg>Everyone</span><span class="t" style="--c:#D44C47"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 8a3 3 0 100-6 3 3 0 000 6zM2.5 14c0-3 2.5-4.8 5.5-4.8s5.5 1.8 5.5 4.8z"/></svg>Claire</span><span class="t" style="--c:#9F6B53"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 1.8L1.8 7.2V14h4.4v-4h3.6v4h4.4V7.2z"/></svg>Unit 5</span><span class="t" style="--c:#787774"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M3.6 3.5h8.8l1.6 4.2V13h-2v-1.5H4V13H2V7.7zM4.6 5l-.9 2.5h8.6L11.4 5z"/></svg>Honda CR-V</span></div><div class="mw-sheet"><div class="mw-th"><i></i><span>Name</span><span>Category</span><span>Belongs to</span><span>Expires</span></div><div class="mw-tr"><svg class="mw-ic" viewBox="0 0 16 16" style="color:#6A55CC"><path d="M4 2.5h8v11H4zM10 7a2 2 0 11-4 0 2 2 0 014 0zM6.5 11.2h3"/></svg><b>Passport</b><span>Identity</span><span>Claire</span><span class="soon" id="st-row">17 Feb 2027</span></div><div class="mw-tr"><svg class="mw-ic" viewBox="0 0 16 16" style="color:#1F8776"><path d="M4 2.5h5.5L12 5v8.5H4zM9.5 2.5V5H12M5.8 11c.7-1.4 1.2-1.4 1.6-.2.3 1 .8 1 2.6-.6"/></svg><b>Lease</b><span>Lease</span><span>Unit 5</span><span>31 Jan 2028</span></div><div class="mw-tr"><svg class="mw-ic" viewBox="0 0 16 16" style="color:#336FD6"><path d="M8 2.5l4.5 1.6v3.4c0 2.7-1.8 4.8-4.5 6-2.7-1.2-4.5-3.3-4.5-6V4.1zM6.2 8l1.3 1.3 2.4-2.6"/></svg><b>Car insurance</b><span>Insurance</span><span>Honda CR-V</span><span>30 Nov 2027</span></div><div class="mw-tfoot">Soonest first</div></div></div>
-      <p class="st-cap"><b>2</b>Kept reads it and files it</p>
+      <div class="mw"><div class="mw-top"><div class="mw-lights"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div><b>Fend</b><div class="mw-seg"><span class="on">Documents</span><span>To review</span><span>Packets</span></div><em>File a document</em></div><div class="mw-tabs"><span class="on" style="--c:#8F8E89"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.8 3.5h4.6l1.3 1.6h6.5V13H1.8z"/></svg>Everyone</span><span class="t" style="--c:#D44C47"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 8a3 3 0 100-6 3 3 0 000 6zM2.5 14c0-3 2.5-4.8 5.5-4.8s5.5 1.8 5.5 4.8z"/></svg>Claire</span><span class="t" style="--c:#9F6B53"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8 1.8L1.8 7.2V14h4.4v-4h3.6v4h4.4V7.2z"/></svg>Unit 5</span><span class="t" style="--c:#787774"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M3.6 3.5h8.8l1.6 4.2V13h-2v-1.5H4V13H2V7.7zM4.6 5l-.9 2.5h8.6L11.4 5z"/></svg>Honda CR-V</span></div><div class="mw-sheet"><div class="mw-th"><i></i><span>Name</span><span>Category</span><span>Belongs to</span><span>Expires</span></div><div class="mw-tr"><svg class="mw-ic" viewBox="0 0 16 16" style="color:#6A55CC"><path d="M4 2.5h8v11H4zM10 7a2 2 0 11-4 0 2 2 0 014 0zM6.5 11.2h3"/></svg><b>Passport</b><span>Identity</span><span>Claire</span><span class="soon" id="st-row">17 Feb 2027</span></div><div class="mw-tr"><svg class="mw-ic" viewBox="0 0 16 16" style="color:#1F8776"><path d="M4 2.5h5.5L12 5v8.5H4zM9.5 2.5V5H12M5.8 11c.7-1.4 1.2-1.4 1.6-.2.3 1 .8 1 2.6-.6"/></svg><b>Lease</b><span>Lease</span><span>Unit 5</span><span>31 Jan 2028</span></div><div class="mw-tr"><svg class="mw-ic" viewBox="0 0 16 16" style="color:#336FD6"><path d="M8 2.5l4.5 1.6v3.4c0 2.7-1.8 4.8-4.5 6-2.7-1.2-4.5-3.3-4.5-6V4.1zM6.2 8l1.3 1.3 2.4-2.6"/></svg><b>Car insurance</b><span>Insurance</span><span>Honda CR-V</span><span>30 Nov 2027</span></div><div class="mw-tfoot">Soonest first</div></div></div>
+      <p class="st-cap"><b>2</b>Fend reads it and files it</p>
     </div>
     <div class="st-arrow" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M4 14h19M16 7l7 7-7 7"/></svg></div>
     <div class="st-col" aria-hidden="true">
@@ -862,7 +862,7 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 <section id="try">
   <div class="head2">
     <h2>Try it with a sample document</h2>
-    <p class="lead">Pick one to see what Kept reads from it.</p>
+    <p class="lead">Pick one to see what Fend reads from it.</p>
   </div>
   <div class="demo">
     <div class="picks" role="group" aria-label="Sample documents">
@@ -885,12 +885,12 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 <section id="tabs">
   <div class="head2">
     <h2>A tab for every person, home and car you look after.</h2>
-    <p class="lead">Kept is laid out like a filing drawer. Each tab holds the documents for one person or one property, with whatever is due next at the top.</p>
+    <p class="lead">Fend is laid out like a filing drawer. Each tab holds the documents for one person or one property, with whatever is due next at the top.</p>
   </div>
-  <div class="shot mt" data-crop-sm="28,60,600,440" role="img" aria-label="Claire's tab in Kept, listing her documents with their status. Her passport is selected and the panel says a new one is waiting for review."><div class="shot-in" aria-hidden="true"><div class="d-win">
+  <div class="shot mt" data-crop-sm="28,60,600,440" role="img" aria-label="Claire's tab in Fend, listing her documents with their status. Her passport is selected and the panel says a new one is waiting for review."><div class="shot-in" aria-hidden="true"><div class="d-win">
 <div class="d-top">
 <div class="d-lights"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>
-<div class="d-plate">Kept <b>/</b> Claire</div>
+<div class="d-plate">Fend <b>/</b> Claire</div>
 <nav class="d-links" aria-label="Sections"><a class="on"><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h5.5L12 5v8.5H4zM9.5 2.5V5H12M6 8h4M6 10.5h3"/></svg>Documents</a><a ><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 9.5l2-6h7l2 6v4h-11zM2.5 9.5h3.2l.8 1.5h3l.8-1.5h3.2"/></svg>To review <b>2</b></a><a ><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h4l1.2 1.5h5.8v7h-11zM6 9.5l1.5 1.5L10 8.2"/></svg>Packets <b>1</b></a></nav>
 <div class="d-find"><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M7 12A5 5 0 107 2a5 5 0 000 10zM11 11l3 3"/></svg><span>Find in Claire's documents</span></div>
 <span class="d-file">File a document</span>
@@ -956,13 +956,13 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 
 <section id="packets">
   <div class="head2">
-    <h2>The bank wants 14 documents. You have 12, and Kept knows which two.</h2>
-    <p class="lead">A packet is everything one application asks for. Start one for a mortgage, a tax filing, a rental or a passport renewal. Kept fills it from your drawer with the newest valid copy of each document and lists what is expiring or missing.</p>
+    <h2>The bank wants 14 documents. You have 12, and Fend knows which two.</h2>
+    <p class="lead">A packet is everything one application asks for. Start one for a mortgage, a tax filing, a rental or a passport renewal. Fend fills it from your drawer with the newest valid copy of each document and lists what is expiring or missing.</p>
   </div>
-  <div class="shot mt" data-crop-sm="28,100,600,440" role="img" aria-label="A mortgage application packet in Kept: fourteen required documents grouped into identity, income and property, twelve ready, one expiring in 15 days and one missing."><div class="shot-in" aria-hidden="true"><div class="d-win">
+  <div class="shot mt" data-crop-sm="28,100,600,440" role="img" aria-label="A mortgage application packet in Fend: fourteen required documents grouped into identity, income and property, twelve ready, one expiring in 15 days and one missing."><div class="shot-in" aria-hidden="true"><div class="d-win">
 <div class="d-top">
 <div class="d-lights"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>
-<div class="d-plate">Kept <b>/</b> Packets <b>/</b> Mortgage application</div>
+<div class="d-plate">Fend <b>/</b> Packets <b>/</b> Mortgage application</div>
 <nav class="d-links" aria-label="Sections"><a ><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h5.5L12 5v8.5H4zM9.5 2.5V5H12M6 8h4M6 10.5h3"/></svg>Documents</a><a ><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 9.5l2-6h7l2 6v4h-11zM2.5 9.5h3.2l.8 1.5h3l.8-1.5h3.2"/></svg>To review <b>2</b></a><a class="on"><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h4l1.2 1.5h5.8v7h-11zM6 9.5l1.5 1.5L10 8.2"/></svg>Packets <b>1</b></a></nav>
 <div class="d-find"><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M7 12A5 5 0 107 2a5 5 0 000 10zM11 11l3 3"/></svg><span>Find in this packet</span></div>
 <span class="d-file">File a document</span>
@@ -981,7 +981,7 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 </div>
 <div class="d-split">
 <div class="d-table">
-<div class="d-th d-pr"><span>The lender asks for</span><span>Kept is using</span><span>Belongs to</span><span>Status</span></div>
+<div class="d-th d-pr"><span>The lender asks for</span><span>Fend is using</span><span>Belongs to</span><span>Status</span></div>
 <div class="d-sub">Identity <span>3 of 4</span></div>
 <div class="d-tr d-pr"><div><svg class="d-ic d-i1" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h8v11H4zM10 7a2 2 0 11-4 0 2 2 0 014 0zM6.5 11.2h3"/></svg><span>Passport</span></div><span class="d-mut">Expires 12 Mar 2027</span><span>Claire</span><span class="d-ok">Ready</span></div>
 <div class="d-tr d-pr"><div><svg class="d-ic d-i1" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11v8h-11zM6.6 7.1a1.1 1.1 0 11-2.2 0 1.1 1.1 0 012.2 0zM4.2 10.2c.2-.8.7-1.2 1.3-1.2s1.1.4 1.3 1.2M9.2 7h2.6M9.2 9.4h2.6"/></svg><span>Driver's licence</span></div><span class="d-mut">Expires 12 Apr 2029</span><span>Claire</span><span class="d-ok">Ready</span></div>
@@ -1020,7 +1020,7 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
       <div class="shot" style="--r:14px" data-crop="250,120,780,560" role="img" aria-label="The export dialog, showing a cover page with an index of the packet and options for one PDF or a folder."><div class="shot-in" aria-hidden="true"><div class="d-win">
 <div class="d-top">
 <div class="d-lights"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>
-<div class="d-plate">Kept <b>/</b> Packets <b>/</b> Mortgage application</div>
+<div class="d-plate">Fend <b>/</b> Packets <b>/</b> Mortgage application</div>
 <nav class="d-links" aria-label="Sections"><a ><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h5.5L12 5v8.5H4zM9.5 2.5V5H12M6 8h4M6 10.5h3"/></svg>Documents</a><a ><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 9.5l2-6h7l2 6v4h-11zM2.5 9.5h3.2l.8 1.5h3l.8-1.5h3.2"/></svg>To review <b>2</b></a><a class="on"><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5h4l1.2 1.5h5.8v7h-11zM6 9.5l1.5 1.5L10 8.2"/></svg>Packets <b>1</b></a></nav>
 <div class="d-find"><svg class="d-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M7 12A5 5 0 107 2a5 5 0 000 10zM11 11l3 3"/></svg><span>Find in this packet</span></div>
 <span class="d-file">File a document</span>
@@ -1039,7 +1039,7 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 </div>
 <div class="d-split">
 <div class="d-table">
-<div class="d-th d-pr"><span>The lender asks for</span><span>Kept is using</span><span>Belongs to</span><span>Status</span></div>
+<div class="d-th d-pr"><span>The lender asks for</span><span>Fend is using</span><span>Belongs to</span><span>Status</span></div>
 <div class="d-sub">Identity <span>3 of 4</span></div>
 <div class="d-tr d-pr"><div><svg class="d-ic d-i1" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h8v11H4zM10 7a2 2 0 11-4 0 2 2 0 014 0zM6.5 11.2h3"/></svg><span>Passport</span></div><span class="d-mut">Expires 12 Mar 2027</span><span>Claire</span><span class="d-ok">Ready</span></div>
 <div class="d-tr d-pr"><div><svg class="d-ic d-i1" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11v8h-11zM6.6 7.1a1.1 1.1 0 11-2.2 0 1.1 1.1 0 012.2 0zM4.2 10.2c.2-.8.7-1.2 1.3-1.2s1.1.4 1.3 1.2M9.2 7h2.6M9.2 9.4h2.6"/></svg><span>Driver's licence</span></div><span class="d-mut">Expires 12 Apr 2029</span><span>Claire</span><span class="d-ok">Ready</span></div>
@@ -1099,10 +1099,10 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
   <div class="also" style="margin-top:0">
     <h2>Other things it does</h2>
     <div class="rows">
-      <div><h3>Search inside scans</h3><p>Search for a policy number or a name and Kept finds it in the text of the scan, not only in file names.</p></div>
+      <div><h3>Search inside scans</h3><p>Search for a policy number or a name and Fend finds it in the text of the scan, not only in file names.</p></div>
       <div><h3>Renewals replace the old copy</h3><p>When you file a new licence, the old one moves to the archive and the reminder moves to the new expiry date.</p></div>
-      <div><h3>Missing documents are flagged</h3><p>If an application needs a recent pay stub and your newest is from August, Kept says so.</p></div>
-      <div><h3>Ordinary files in Finder</h3><p>Documents are saved as clearly named PDFs in a folder you choose. If you stop using Kept, the files are still there.</p></div>
+      <div><h3>Missing documents are flagged</h3><p>If an application needs a recent pay stub and your newest is from August, Fend says so.</p></div>
+      <div><h3>Ordinary files in Finder</h3><p>Documents are saved as clearly named PDFs in a folder you choose. If you stop using Fend, the files are still there.</p></div>
     </div>
   </div>
 </section>
@@ -1112,8 +1112,8 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
   <div class="wrap">
     <div>
       <h2>Your passport is not going to anyone's cloud.</h2>
-      <p>These are some of the most sensitive files you own. Kept reads them with Apple's on-device intelligence, the text recognition and language understanding built into macOS. The reading happens on your own machine, and Kept has no server to send anything to.</p>
-      <p class="proof">You can check this with any network monitor. Kept makes no connections.</p>
+      <p>These are some of the most sensitive files you own. Fend reads them with Apple's on-device intelligence, the text recognition and language understanding built into macOS. The reading happens on your own machine, and Fend has no server to send anything to.</p>
+      <p class="proof">You can check this with any network monitor. Fend makes no connections.</p>
     </div>
     <svg class="vault" viewBox="0 0 520 318" role="img" aria-label="Line drawing: a MacBook with a closed vault door on its screen.">
       <g class="v-l">
@@ -1135,8 +1135,8 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
     </svg>
     <ul class="facts">
       <li><div><b>Read on your Mac</b><span>Apple's on-device intelligence does the reading. No outside AI service sees your documents.</span></div></li>
-      <li><div><b>No account</b><span>There is no sign-up, so Kept holds no information about you.</span></div></li>
-      <li><div><b>No internet permission</b><span>Kept ships without network access, and macOS enforces that. Purchases and updates go through the App Store, and calendar sync is done by macOS.</span></div></li>
+      <li><div><b>No account</b><span>There is no sign-up, so Fend holds no information about you.</span></div></li>
+      <li><div><b>No internet permission</b><span>Fend ships without network access, and macOS enforces that. Purchases and updates go through the App Store, and calendar sync is done by macOS.</span></div></li>
       <li><div><b>Protected by your Mac</b><span>Your documents sit on your own disk, protected by your Mac login, and by FileVault if you use it. Touch ID can lock the app.</span></div></li>
     </ul>
   </div>
@@ -1149,8 +1149,8 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
     <h2>Why this exists</h2>
     <div>
       <p>I look after the paperwork for my family: our IDs, a couple of properties and their leases, the car, the insurance and the tax slips. Nearly all of it expires or renews, and I had no reliable way to be reminded.</p>
-      <p>When a mortgage application asked for most of it at once, I went looking for an app that would file documents as I dropped them in, put the renewals on my calendar and not make me fill in forms. I couldn't find one that kept everything on my own Mac, so I built Kept.</p>
-      <p class="sig">Nadim, maker of Kept</p>
+      <p>When a mortgage application asked for most of it at once, I went looking for an app that would file documents as I dropped them in, put the renewals on my calendar and not make me fill in forms. I couldn't find one that kept everything on my own Mac, so I built Fend.</p>
+      <p class="sig">Nadim, maker of Fend</p>
     </div>
   </div>
 </section>
@@ -1179,11 +1179,11 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
   <div class="faqgrid">
   <h2>Questions</h2>
   <div class="faq">
-    <details open><summary>What if Kept reads a date wrong?</summary><p>Nothing is filed until you confirm it. Kept highlights each value on the page where it found it, so a wrong date is easy to spot, and you can fix a single field before pressing Return. Passports get a second check against the machine-readable lines at the bottom.</p></details>
-    <details><summary>If it has no internet access, how do I pay and get updates?</summary><p>Through the Mac App Store. The store handles payment and updates, so Kept itself never needs to go online. Calendar events sync the same way: Kept hands them to the Mac's Calendar, and macOS syncs them to iCloud, Google or Exchange.</p></details>
-    <details><summary>Does it work with documents from my country?</summary><p>Version 1 is tuned for Canadian documents, and US formats are next. Passports from any country work, because they share one international layout. Anything Kept doesn't recognise is still filed and searchable, and you can set its date once by hand.</p></details>
+    <details open><summary>What if Fend reads a date wrong?</summary><p>Nothing is filed until you confirm it. Fend highlights each value on the page where it found it, so a wrong date is easy to spot, and you can fix a single field before pressing Return. Passports get a second check against the machine-readable lines at the bottom.</p></details>
+    <details><summary>If it has no internet access, how do I pay and get updates?</summary><p>Through the Mac App Store. The store handles payment and updates, so Fend itself never needs to go online. Calendar events sync the same way: Fend hands them to the Mac's Calendar, and macOS syncs them to iCloud, Google or Exchange.</p></details>
+    <details><summary>Does it work with documents from my country?</summary><p>Version 1 is tuned for Canadian documents, and US formats are next. Passports from any country work, because they share one international layout. Anything Fend doesn't recognise is still filed and searchable, and you can set its date once by hand.</p></details>
     <details><summary>Can I add tabs for other things, like a business or a pet?</summary><p>Yes. Add a tab, name it, and pick an icon and a colour. Documents you file under it get their own reminders like everything else.</p></details>
-    <details><summary>What if my Documents folder syncs to iCloud?</summary><p>Then Apple syncs it, as it does your other files. Kept itself sends nothing. If you want everything fully local, pick a folder outside iCloud Drive.</p></details>
+    <details><summary>What if my Documents folder syncs to iCloud?</summary><p>Then Apple syncs it, as it does your other files. Fend itself sends nothing. If you want everything fully local, pick a folder outside iCloud Drive.</p></details>
     <details><summary>Is there an iPhone app?</summary><p>Not yet. Reminders reach your phone through your calendar.</p></details>
     <details><summary>What happens when version 2 comes out?</summary><p>Your copy keeps working, with every version 1 update. A future version 2 would be an optional paid upgrade.</p></details>
   </div>
@@ -1191,10 +1191,10 @@ width:1280px;height:800px;box-sizing:border-box;position:relative;overflow:hidde
 </section>
 
 <div class="final" style="display:block">
-  <h2>Try Kept free for 14 days.</h2>
+  <h2>Try Fend free for 14 days.</h2>
   <div class="cta"><a class="btn" href="#pricing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11.2l-3.6-3.6L7 12l5 5 5-5-1.4-1.4-3.6 3.6V3zM5 19h14v2H5z"/></svg>Download for Mac</a><span class="fine">Then US$39, once. No account needed.</span></div>
 </div>
-<footer><span>Kept for Mac</span><span>The people, addresses and documents shown are fictional samples.</span></footer>
+<footer><span>Fend for Mac</span><span>The people, addresses and documents shown are fictional samples.</span></footer>
 </div>
 
 <script>

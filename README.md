@@ -1,4 +1,4 @@
-# Kept marketing website
+# Fend marketing website
 
 One static page. No build step, no dependencies: open `index.html` in a
 browser, or serve the folder (`python3 -m http.server` from here).
