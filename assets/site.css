@@ -226,3 +226,4 @@ body{margin:0;background:#F2F0EA}*{box-sizing:border-box}a{color:inherit;text-de
 .hx .cta{margin-top:36px}.hx .btn{height:44px;font-size:14.5px;padding:0 20px}
 .hx .fine{margin-top:12px;font-size:13px;color:color-mix(in srgb,var(--ink) 50%,var(--paper))}
 .hx-scene{margin-top:clamp(40px,5vw,72px)}
+.hx .hsent b{font-weight:600;color:var(--ink)}
