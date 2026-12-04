@@ -219,3 +219,10 @@ body{margin:0;background:#F2F0EA}*{box-sizing:border-box}a{color:inherit;text-de
 .ha-stamp{left:calc(50% - 700px);top:6px;width:168px;height:168px;filter:none;opacity:.5}.ha-stamp svg{width:100%;height:100%;transform:rotate(-14deg);fill:none;stroke:#2F3E46;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ha-stamp text{fill:#2F3E46;stroke:none;font:600 15px 'Geist Mono',monospace;letter-spacing:2.6px}
 @media(max-width:900px){.hx-art{display:none}}@media(prefers-reduced-motion:reduce){.ha{animation:none}}
 .ha-bar{display:block;height:6px;border-radius:3px;background:rgba(47,62,70,.16);flex:none}.ha-bar.dk{background:rgba(47,62,70,.42);height:7px}.ha-bar.hl{background:#F2D98A}.ha-pass .ha-bar{background:rgba(233,196,106,.55);height:5px}.ha-cal small{height:30px;padding:0}.ha-cal b{display:block;width:44px;height:50px;margin:16px 0 12px;border-radius:6px;background:rgba(47,62,70,.5)}.ha-cal .ha-bar{margin-top:6px}.ha-rcpt>div{gap:9px}.ha-rcpt span{display:flex;justify-content:space-between}
+/* Hero, calmer: smaller type, more room */
+.hx{padding-top:clamp(64px,9vw,128px)}.hx-copy{max-width:1000px}
+.hx h1{font-size:clamp(32px,3.9vw,54px);line-height:1.08;letter-spacing:-.02em}
+.hx .hsent{margin-top:20px;max-width:38em;font-size:clamp(15.5px,1.15vw,17px);line-height:1.65;color:color-mix(in srgb,var(--ink) 62%,var(--paper))}
+.hx .cta{margin-top:36px}.hx .btn{height:44px;font-size:14.5px;padding:0 20px}
+.hx .fine{margin-top:12px;font-size:13px;color:color-mix(in srgb,var(--ink) 50%,var(--paper))}
+.hx-scene{margin-top:clamp(40px,5vw,72px)}
